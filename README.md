@@ -1,7 +1,6 @@
 ### 3B3T Player-Archive-Static
 by Zyrixel and stalker99699
-частота обновлений 1 раз в месяц каждого первого числа
-
+частота обновлений 1 раз в неделю в понедельник каждого 
 ## Star History
 
 <a href="https://www.star-history.com/?repos=zyrixelxx%2F3b3t.org-player-archive&type=date&legend=top-left">
